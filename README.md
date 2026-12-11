@@ -12,13 +12,13 @@ brew install npm
 Once these commands finish, run the following command in your terminal:
 
 ```bash
-git clone https://github.com/WT-Dougherty/TwistedBrothers.git
+git clone https://github.com/WT-Dougherty/twisted-brothers.git
 ```
 
-This will copy the repo to your computer in a folder called "TwistedBrothers". Now run the following commands in the same terminal window:
+This will copy the repo to your computer in a folder called "twisted-brothers". Now run the following commands in the same terminal window:
 
 ```bash
-cd TwistedBrothers
+cd twisted-brothers
 npm install
 ```
 
